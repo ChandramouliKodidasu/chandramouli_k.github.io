@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chandramouli Kodidasu | RAG</title>
+<meta name="description" content="Agentic RAG, Self-RAG, Corrective RAG, Graph RAG, Vectorless RAG, hybrid search and evaluation: an interactive guide by Chandramouli Kodidasu.">
+<meta property="og:title" content="Chandramouli Kodidasu | RAG">
+<meta property="og:description" content="Agentic RAG, Self-RAG, Corrective RAG, Graph RAG, Vectorless RAG, hybrid search and evaluation: an interactive guide by Chandramouli Kodidasu.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14213d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314213d'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='white'%3ECK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="logo">CK</span>Chandramouli</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Projects</a></li><li><a href="agentic-ai.html">Agentic AI</a></li><li><a href="rag.html" aria-current="page">RAG</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+  <h1>Retrieval-Augmented Generation</h1>
+  <p class="lede">RAG gives a language model the right documents at answer time. The hard part is retrieving well and proving it.</p>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="sec-head"><h2>RAG explorer</h2><p class="lede">Pick a type to see how it flows and when it fits.</p></div>
+  <div class="tabs" role="tablist" aria-label="RAG types"><button role="tab" id="t-naive" aria-controls="p-naive" aria-selected="true" type="button">Naive RAG</button><button role="tab" id="t-hybrid" aria-controls="p-hybrid" aria-selected="false" type="button">Hybrid and reranked</button><button role="tab" id="t-query" aria-controls="p-query" aria-selected="false" type="button">Query intelligence</button><button role="tab" id="t-agentic" aria-controls="p-agentic" aria-selected="false" type="button">Agentic RAG</button><button role="tab" id="t-self" aria-controls="p-self" aria-selected="false" type="button">Self-RAG</button><button role="tab" id="t-crag" aria-controls="p-crag" aria-selected="false" type="button">Corrective RAG (CRAG)</button><button role="tab" id="t-graph" aria-controls="p-graph" aria-selected="false" type="button">Graph RAG</button><button role="tab" id="t-vectorless" aria-controls="p-vectorless" aria-selected="false" type="button">Vectorless RAG</button><button role="tab" id="t-multimodal" aria-controls="p-multimodal" aria-selected="false" type="button">Multimodal RAG</button></div>
+  <div class="card panel" role="tabpanel" id="p-naive" aria-labelledby="t-naive"><h3>Naive RAG</h3><p>Split documents, embed the chunks, retrieve the closest ones and hand them to the model.</p><div class="flow"><span>Chunk</span><em>&rarr;</em><span>Embed</span><em>&rarr;</em><span>Vector search</span><em>&rarr;</em><span>Generate</span></div><p><strong>Best for:</strong> Prototypes and small, clean knowledge bases.</p></div><div class="card panel" role="tabpanel" id="p-hybrid" aria-labelledby="t-hybrid" hidden><h3>Hybrid and reranked</h3><p>Combine keyword search (BM25) with vector search, merge the lists with Reciprocal Rank Fusion, filter by metadata, then rerank with a cross-encoder.</p><div class="flow"><span>BM25</span><em>&rarr;</em><span>Vector</span><em>&rarr;</em><span>RRF merge</span><em>&rarr;</em><span>Metadata filter</span><em>&rarr;</em><span>Rerank</span><em>&rarr;</em><span>Generate</span></div><p><strong>Best for:</strong> Production systems where exact terms and meaning both matter.</p><p><span class="chip t">In my work</span> Used in my AiDE chatbots: Qdrant vector search with client, industry and tech-stack metadata.</p></div><div class="card panel" role="tabpanel" id="p-query" aria-labelledby="t-query" hidden><h3>Query intelligence</h3><p>Improve the question before searching: decompose it into sub-questions, generate several rewrites (multi-query), or write a hypothetical answer and search with it (HyDE).</p><div class="flow"><span>Question</span><em>&rarr;</em><span>Decompose / multi-query / HyDE</span><em>&rarr;</em><span>Retrieve each</span><em>&rarr;</em><span>Merge</span><em>&rarr;</em><span>Generate</span></div><p><strong>Best for:</strong> Vague, multi-part or very short questions.</p></div><div class="card panel" role="tabpanel" id="p-agentic" aria-labelledby="t-agentic" hidden><h3>Agentic RAG</h3><p>An agent decides whether to retrieve, which source to use, and whether to search again.</p><div class="flow"><span>Agent plans</span><em>&rarr;</em><span>Pick source or tool</span><em>&rarr;</em><span>Retrieve</span><em>&rarr;</em><span>Judge</span><em>&rarr;</em><span>Retry or answer</span></div><p><strong>Best for:</strong> Several data sources, or questions that need more than one lookup.</p><p><span class="chip t">In my work</span> Foundation of my multi-agent work with LangChain and LangGraph.</p></div><div class="card panel" role="tabpanel" id="p-self" aria-labelledby="t-self" hidden><h3>Self-RAG</h3><p>The model decides when to retrieve and critiques its own output for relevance and support while generating.</p><div class="flow"><span>Need retrieval?</span><em>&rarr;</em><span>Retrieve</span><em>&rarr;</em><span>Generate</span><em>&rarr;</em><span>Self-critique</span><em>&rarr;</em><span>Revise</span></div><p><strong>Best for:</strong> Cases where unnecessary retrieval adds noise and unsupported claims are costly.</p></div><div class="card panel" role="tabpanel" id="p-crag" aria-labelledby="t-crag" hidden><h3>Corrective RAG (CRAG)</h3><p>A lightweight evaluator scores the retrieved documents. If they are weak, the system filters them, rewrites the query or falls back to web search.</p><div class="flow"><span>Retrieve</span><em>&rarr;</em><span>Grade documents</span><em>&rarr;</em><span>Good: refine</span><em>&rarr;</em><span>Poor: rewrite or web search</span><em>&rarr;</em><span>Generate</span></div><p><strong>Best for:</strong> When retrieval quality varies and wrong context is harmful.</p></div><div class="card panel" role="tabpanel" id="p-graph" aria-labelledby="t-graph" hidden><h3>Graph RAG</h3><p>Extract entities and relations into a knowledge graph and retrieve by traversing connections and community summaries.</p><div class="flow"><span>Extract entities</span><em>&rarr;</em><span>Build graph</span><em>&rarr;</em><span>Traverse and summarise</span><em>&rarr;</em><span>Generate</span></div><p><strong>Best for:</strong> Questions about relationships and themes across many documents.</p></div><div class="card panel" role="tabpanel" id="p-vectorless" aria-labelledby="t-vectorless" hidden><h3>Vectorless RAG</h3><p>Skip embeddings. Build a table-of-contents style tree of the document and let the model reason its way to the right section.</p><div class="flow"><span>Build document tree</span><em>&rarr;</em><span>Model navigates sections</span><em>&rarr;</em><span>Read section</span><em>&rarr;</em><span>Generate</span></div><p><strong>Best for:</strong> Long, well-structured documents such as manuals, filings and SOPs.</p></div><div class="card panel" role="tabpanel" id="p-multimodal" aria-labelledby="t-multimodal" hidden><h3>Multimodal RAG</h3><p>Retrieve and reason over images as well as text, for example a photo of equipment matched with the manual that describes it.</p><div class="flow"><span>Image + text query</span><em>&rarr;</em><span>Fuse query</span><em>&rarr;</em><span>Retrieve</span><em>&rarr;</em><span>Vision model</span><em>&rarr;</em><span>Generate</span></div><p><strong>Best for:</strong> Technical documents where pictures carry meaning.</p><p><span class="chip t">In my work</span> Used in the Novo Nordisk assistant with GPT-4o vision and a five-stage query pipeline.</p></div>
+</div></section>
+
+<section class="block alt"><div class="wrap">
+  <div class="sec-head"><h2>The retrieval stack</h2></div>
+  <div class="grid g3">
+    <article class="card tint-v"><h3>Chunking</h3><p>Fixed-size, recursive and semantic chunking, chosen per document type and tested against real questions.</p></article>
+    <article class="card tint-t"><h3>Search and rerank</h3><p>BM25 plus vectors with RRF, metadata filtering, then bi-encoder or cross-encoder rerankers for precision.</p></article>
+    <article class="card tint-a"><h3>Speed and cost</h3><p>Prompt caching and Redis caching for query embeddings, retrieved context and final responses.</p></article>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="sec-head"><h2>Measuring quality</h2></div>
+  <div class="grid g3">
+    <article class="card"><h3>RAGAS</h3><p>Faithfulness, answer relevance, context precision and recall.</p></article>
+    <article class="card"><h3>DeepEval and G-Eval</h3><p>Test-style evaluations and LLM-as-judge scoring on custom criteria.</p></article>
+    <article class="card"><h3>LangSmith and Langfuse</h3><p>Traces for every retrieval and generation, so a bad answer can be traced to the step that caused it.</p></article>
+  </div>
+</div></section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Chandramouli Kodidasu. Hyderabad, India.</span>
+    <span><a href="https://www.linkedin.com/in/chandramouli-kodidasu-79a728231/" rel="noopener">LinkedIn</a> &middot; <a href="mailto:chandramoulikodidasu@gmail.com">chandramoulikodidasu@gmail.com</a></span>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>
