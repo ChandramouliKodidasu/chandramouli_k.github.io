@@ -8,76 +8,42 @@
 <meta property="og:title" content="Chandramouli Kodidasu | AI Engineer: Agentic AI, RAG and Multi-Agent Systems">
 <meta property="og:description" content="AI Engineer specialising in Agentic AI, multi-agent systems, advanced RAG and full-stack development. Portfolio of Chandramouli Kodidasu.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#14213d">
+<meta name="theme-color" content="#333333">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314213d'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='white'%3ECK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="index.html"><span class="logo">CK</span>Chandramouli</a>
+    <a class="brand" href="index.html"><span class="logo">CK</span><span class="brand-copy">Chandramouli <small>AI Engineer</small></span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
-    <nav class="nav" id="nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Projects</a></li><li><a href="agentic-ai.html">Agentic AI</a></li><li><a href="rag.html">RAG</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <nav class="nav" id="nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="index.html#showcase">Showcase</a></li><li><a href="projects.html">Projects</a></li><li><a href="agentic-ai.html">Agentic AI</a></li><li><a href="rag.html">RAG</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
   </div>
 </header>
+<div class="stripe" aria-hidden="true"></div>
 <main id="main">
-
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <p class="status"><i></i> Open to new opportunities</p>
-      <h1>I build AI agents that are measurable, grounded and reliable.</h1>
-      <p class="lede">Hi, I'm <strong>Chandramouli Kodidasu</strong>, an AI Engineer in Hyderabad. I design multi-agent systems, advanced RAG pipelines and the full-stack apps that ship them, for healthcare, life sciences and enterprise teams.</p>
-      <div class="row">
-        <a class="btn" href="projects.html">See my projects</a>
-        <a class="btn ghost" href="contact.html">Get in touch</a>
-      </div>
-    </div>
-    <div class="graph-card" aria-label="Animated multi-agent workflow">
-      <div class="cap"><span>A multi-agent run, simplified</span><button id="graphToggle" type="button">Pause</button></div>
-      <svg id="agentGraph" viewBox="0 0 500 320" role="img" aria-label="Diagram: user to supervisor agent, which calls retriever, tools and critic, then returns an answer">
-        <path d="M95,170 L150,170" fill="none" stroke="#5a6aa0" stroke-width="2" stroke-dasharray="4 5"/><path d="M240,170 C270,170 270,70 300,70" fill="none" stroke="#5a6aa0" stroke-width="2" stroke-dasharray="4 5"/><path d="M240,170 L300,170" fill="none" stroke="#5a6aa0" stroke-width="2" stroke-dasharray="4 5"/><path d="M240,170 C270,170 270,270 300,270" fill="none" stroke="#5a6aa0" stroke-width="2" stroke-dasharray="4 5"/><path d="M390,70 C430,70 455,110 455,150" fill="none" stroke="#5a6aa0" stroke-width="2" stroke-dasharray="4 5"/><path d="M390,170 L420,170" fill="none" stroke="#5a6aa0" stroke-width="2" stroke-dasharray="4 5"/><path d="M390,270 C430,270 455,230 455,190" fill="none" stroke="#5a6aa0" stroke-width="2" stroke-dasharray="4 5"/><g class="node" data-k="user" tabindex="0" role="button" aria-label="User"><rect x="15" y="150" width="80" height="40" rx="12" fill="#ffffff1f"/><text x="55.0" y="175" text-anchor="middle">User</text></g><g class="node" data-k="planner" tabindex="0" role="button" aria-label="Supervisor"><rect x="150" y="150" width="90" height="40" rx="12" fill="#5b4fcf"/><text x="195.0" y="175" text-anchor="middle">Supervisor</text></g><g class="node" data-k="retriever" tabindex="0" role="button" aria-label="Retriever"><rect x="300" y="50" width="90" height="40" rx="12" fill="#0b8f93"/><text x="345.0" y="75" text-anchor="middle">Retriever</text></g><g class="node" data-k="tools" tabindex="0" role="button" aria-label="Tools / MCP"><rect x="300" y="150" width="90" height="40" rx="12" fill="#0b8f93"/><text x="345.0" y="175" text-anchor="middle">Tools / MCP</text></g><g class="node" data-k="critic" tabindex="0" role="button" aria-label="Critic"><rect x="300" y="250" width="90" height="40" rx="12" fill="#e4577a"/><text x="345.0" y="275" text-anchor="middle">Critic</text></g><g class="node" data-k="answer" tabindex="0" role="button" aria-label="Answer"><rect x="420" y="150" width="70" height="40" rx="12" fill="#ffffff1f"/><text x="455.0" y="175" text-anchor="middle">Answer</text></g><circle r="4.5" fill="#f2b134"><animateMotion dur="3.2s" begin="-0.0s" repeatCount="indefinite" path="M95,170 L150,170"/></circle><circle r="4.5" fill="#f2b134"><animateMotion dur="3.2s" begin="-0.45s" repeatCount="indefinite" path="M240,170 C270,170 270,70 300,70"/></circle><circle r="4.5" fill="#f2b134"><animateMotion dur="3.2s" begin="-0.9s" repeatCount="indefinite" path="M240,170 L300,170"/></circle><circle r="4.5" fill="#f2b134"><animateMotion dur="3.2s" begin="-1.35s" repeatCount="indefinite" path="M240,170 C270,170 270,270 300,270"/></circle><circle r="4.5" fill="#f2b134"><animateMotion dur="3.2s" begin="-1.8s" repeatCount="indefinite" path="M390,70 C430,70 455,110 455,150"/></circle><circle r="4.5" fill="#f2b134"><animateMotion dur="3.2s" begin="-2.25s" repeatCount="indefinite" path="M390,170 L420,170"/></circle><circle r="4.5" fill="#f2b134"><animateMotion dur="3.2s" begin="-2.7s" repeatCount="indefinite" path="M390,270 C430,270 455,230 455,190"/></circle>
-      </svg>
-      <p class="graph-note" id="graphNote" aria-live="polite">Select a node to see what it does.</p>
-    </div>
+<section class="home-hero"><div class="wrap home-grid">
+  <div class="intro">
+    <span class="role-badge">Agentic AI Engineer · AI / ML · Full Stack</span>
+    <h1>Chandramouli<br>Kodidasu<span class="period">.</span></h1>
+    <div class="bio-card"><div class="eyebrow">ABOUT ME</div><p>I build production-grade AI systems end to end, from model fundamentals and multi-agent workflows to the full-stack applications that bring them to people.</p><p>At ValueLabs, I design grounded RAG systems, AI agents, and healthcare and enterprise solutions — from early prototypes to deployed products.</p></div>
+    <div><h2 class="minor-title">Core skills &amp; tools</h2><div class="home-pills"><span>Agentic AI</span><span>Multi-Agent Systems</span><span>Advanced RAG</span><span>Machine Learning</span><span>Python</span><span>LangGraph</span><span>FastAPI</span><span>Spring Boot</span><span>React</span><span>Qdrant</span></div></div>
+    <div><h2 class="minor-title">Connect here</h2><div class="connect-links"><a href="https://www.linkedin.com/in/chandramouli-kodidasu-79a728231/">LinkedIn <span>↗</span></a><a href="https://github.com/ChandramouliKodidasu">GitHub <span>↗</span></a><a href="mailto:chandramoulikodidasu@gmail.com">Email <span>↗</span></a></div></div>
   </div>
-  <div class="wrap">
-    <div class="stats">
-      <div class="stat"><b>3 yrs</b><span>building production AI at ValueLabs</span></div>
-      <div class="stat"><b>95%</b><span>response accuracy on the AiDE Sales RAG chatbot</span></div>
-      <div class="stat"><b>60%</b><span>less manual sales effort</span></div>
-      <div class="stat"><b>70%</b><span>less manual meeting workload</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="block alt">
-  <div class="wrap">
-    <div class="sec-head"><h2>What I do</h2><p class="lede">From the first idea to a deployed product, usually as the one person who sees the whole picture.</p></div>
-    <div class="grid g3">
-      <article class="card tint-v"><h3>Agentic AI</h3><p>Multi-agent workflows with LangChain and LangGraph, Google ADK, tool use through MCP and agent-to-agent communication with A2A.</p><a href="agentic-ai.html">Explore agentic AI</a></article>
-      <article class="card tint-t"><h3>Advanced RAG</h3><p>Hybrid search, rerankers, query rewriting, Agentic, Self, Corrective, Graph and Vectorless RAG, with evaluation on every change.</p><a href="rag.html">Explore RAG</a></article>
-      <article class="card tint-a"><h3>Full-stack delivery</h3><p>Spring Boot, FastAPI, Django and React on PostgreSQL, Redis and Qdrant, shipped with Docker and CI/CD.</p><a href="skills.html">See the stack</a></article>
-    </div>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <div class="sec-head"><h2>Selected work</h2></div>
-    <div class="grid g3">
-      <article class="card"><span class="chip t">RAG</span><h3 style="margin-top:12px">Novo Nordisk multimodal assistant</h3><p>Employees ask questions in text or images across thousands of SOPs and manuals. Built solo: chatbot in 1 day, multimodal in 3 to 4 more.</p></article>
-      <article class="card"><span class="chip">Multi-agent</span><h3 style="margin-top:12px">Legacy Java migration agents</h3><p>Four agents detect, replace, verify and document deprecated code, cutting manual migration effort by 40%.</p></article>
-      <article class="card"><span class="chip a">Automation</span><h3 style="margin-top:12px">ZatPark PCN RPA bot</h3><p>Selenium plus LLM decisions and Qdrant precedents, running parking charge notice workflows around the clock for a UK client.</p></article>
-    </div>
-    <p style="margin-top:24px"><a class="btn ghost" href="projects.html">All projects</a></p>
-  </div>
-</section>
-
+  <div class="hero-aside"><div class="visual-card" aria-label="Illustration of an AI workflow"><div class="visual-top"><span>AI SYSTEMS / 01</span><span>● &nbsp; CONNECTED</span></div><div class="orbital"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="core-mark">CK<small>AI ENGINEER</small></div><span class="node-label n1">AGENTS</span><span class="node-label n2">RETRIEVAL</span><span class="node-label n3">TOOLS</span><span class="node-label n4">EVALUATION</span></div><div class="visual-bottom"><span>FROM IDEA TO IMPACT</span><span>HYDERABAD, INDIA</span></div></div><div class="aside-actions"><a class="btn" href="projects.html">Explore my work <span>↗</span></a><a class="btn ghost" href="about.html">More about me</a></div></div>
+</div></section>
+<section class="home-section" id="showcase"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">SELECTED WORK / 01—04</div><h2>Project Showcase</h2><p class="lede">A selection of AI systems, intelligent automation, and full-stack products.</p></div><a class="text-link" href="projects.html">View all projects ↗</a></div>
+<div class="showcase-grid">
+<a class="showcase-card" href="projects.html#legacy-migration"><div class="showcase-art art-agents"><span class="art-number">01</span><div class="art-flow"><b>DETECT</b><i>→</i><b>REPLACE</b><i>→</i><b>VERIFY</b></div><span class="art-caption">MULTI-AGENT SYSTEM</span></div><div class="showcase-copy"><div class="eyebrow">AGENTIC AI / AUTOMATION</div><h3>Legacy code migration agents</h3><p>A four-agent workflow that detects, replaces, verifies, and documents Java code changes.</p><span class="result">40% less manual effort ↗</span></div></a>
+<a class="showcase-card" href="projects.html#multimodal-assistant"><div class="showcase-art art-rag"><span class="art-number">02</span><div class="art-stack"><b>QUERY</b><b>RETRIEVE</b><b>ANSWER</b></div><span class="art-caption">MULTIMODAL RAG</span></div><div class="showcase-copy"><div class="eyebrow">RAG / LIFE SCIENCES</div><h3>Multimodal knowledge assistant</h3><p>Text and image questions over manufacturing SOPs and manuals, powered by GPT-4o and Qdrant.</p><span class="result">Explore the project ↗</span></div></a>
+<a class="showcase-card" href="projects.html#customer-360"><div class="showcase-art art-data"><span class="art-number">03</span><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="art-caption">CUSTOMER INTELLIGENCE</span></div><div class="showcase-copy"><div class="eyebrow">MACHINE LEARNING / FULL STACK</div><h3>Customer 360 &amp; retention</h3><p>A proof of concept combining churn scoring, opportunity flags, KPI dashboards, and generated outreach.</p><span class="result">Explore the project ↗</span></div></a>
+<a class="showcase-card" href="projects.html#meeting-management"><div class="showcase-art art-voice"><span class="art-number">04</span><div class="wave">▁ ▃ ▆ ▄ █ ▆ ▂ ▅ ▇ ▃ ▁</div><span class="art-caption">SPEECH INTELLIGENCE</span></div><div class="showcase-copy"><div class="eyebrow">SPEECH AI / PRODUCT</div><h3>AI-driven meeting management</h3><p>Transcription, summaries, action items, and retrieval-powered questions for meeting workflows.</p><span class="result">70% less manual workload ↗</span></div></a>
+</div></div></section>
+<section class="home-section home-expertise"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">WHAT I DO</div><h2>Built across the stack</h2><p class="lede">From intelligent workflows to the interfaces and infrastructure that support them.</p></div></div><div class="grid g3"><a class="expertise-card" href="agentic-ai.html"><span>01 / AGENTS</span><h3>Agentic AI</h3><p>Orchestration, tool use, multi-agent workflows, and evaluation.</p><b>Explore ↗</b></a><a class="expertise-card" href="rag.html"><span>02 / KNOWLEDGE</span><h3>Advanced RAG</h3><p>Hybrid retrieval, reranking, grounded responses, and observability.</p><b>Explore ↗</b></a><a class="expertise-card" href="skills.html"><span>03 / ENGINEERING</span><h3>AI &amp; full stack</h3><p>Machine learning, APIs, React, databases, containers, and delivery.</p><b>Explore ↗</b></a></div></div></section>
 </main>
 <footer>
   <div class="wrap">
