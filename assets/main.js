@@ -97,3 +97,33 @@
     });
   }
 })();
+
+// Browse featured projects without autoplay; the cards remain swipeable and keyboard scrollable.
+(function () {
+  var slider = document.getElementById('project-slider');
+  if (!slider) return;
+  document.querySelectorAll('[data-slide]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var card = slider.querySelector('.showcase-card');
+      var distance = card ? card.getBoundingClientRect().width + 22 : slider.clientWidth;
+      slider.scrollBy({ left: button.dataset.slide === 'next' ? distance : -distance, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
+  });
+})();
+
+// Reveal content as it enters the viewport; all content remains visible without JavaScript.
+(function () {
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var elements = document.querySelectorAll('.showcase-card, .expertise-card, .flash-card, .architecture-grid article, .case-card, .project, .skill-cat');
+  if (!elements.length) return;
+  document.documentElement.classList.add('reveal-ready');
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  elements.forEach(function (element) { element.classList.add('reveal'); observer.observe(element); });
+})();
